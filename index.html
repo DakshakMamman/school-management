@@ -4,35 +4,86 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/src/output.css">
-    <title>Document</title>
+    <title>The British School</title>
 </head>
 <body>
-    <div class="grid grid-cols-2">
-        <div>
-            <nav class="flex justify-between mt-6 px-6">
-                <div><img src="./image/logo.png" alt=""></div>
-                <div class="flex gap-4">
-                    <div>Programs</div>
-                    <div>Extra-Curricular</div>
+    <div class="grid grid-cols-2 h-screen overflow-hidden">
+        <!-- Left Column -->
+        <div class="bg-amber-50 p-8 relative overflow-hidden">
+            <!-- Background Circles -->
+            <div class="absolute top-10 right-10 w-32 h-32 bg-amber-200 rounded-full opacity-30"></div>
+            <div class="absolute bottom-20 left-10 w-24 h-24 bg-amber-300 rounded-full opacity-20"></div>
+            
+            <!-- Navigation -->
+            <nav class="flex justify-between items-center relative z-10">
+                <div><img src="./image/logo.png" alt="The British School" class="w-32 h-auto"></div>
+                <div class="flex gap-6">
+                    <div class="text-lg font-semibold text-gray-800 hover:text-amber-600 transition-colors cursor-pointer">Programs</div>
+                    <div class="text-lg font-semibold text-gray-800 hover:text-amber-600 transition-colors cursor-pointer">Extra-Curricular</div>
                 </div>
             </nav>
-            <main class="mt-16 px-6 ">
-                <div>
-                    <img src="./image/Group 11.png" alt="" class="">
+            
+            <!-- Main Content -->
+            <main class="mt-20 relative z-10">
+                <img src="./image/Group 11.png" alt="">
+                
+                <p class="mt-8 text-gray-700 text-lg leading-relaxed max-w-lg">
+                    Lorem ipsum dolor sit amet consectetur adipiscing elit. 
+                    Ullamcorper augue cras massa facilisis dolor volutpat quam 
+                    risus venenatis. Tortor sollicitudin interdum.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex felx-row gap-5 mt-10 space-y-4">
+                    <button class="bg-amber-500 text-white px-8 py-4 rounded-lg font-semibold flex items-center gap-2 hover:bg-amber-600 transition-colors shadow-lg">
+                        JOIN US TODAY
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </button>
+                    
+                    <div class="flex items-center gap-2 text-amber-600 font-semibold cursor-pointer hover:text-amber-700 transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path>
+                        </svg>
+                        Watch our welcome video
+                    </div>
+                </div>
+                
+                <!-- Certification Logos -->
+                <div class="mt-16 flex gap-8">
+                    <div class="bg-white p-4 rounded-lg shadow-md">
+                        <div class="text-2xl font-bold text-blue-600">IELTS</div>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-md">
+                        <div class="text-2xl font-bold text-green-600">TOEFL</div>
+                    </div>
                 </div>
             </main>
         </div>
-        <div >
-            <img src="./image/Group 1.png" alt="" class="w-full h-full">
-            <div class="relative bottom-[98%] flex justify-between">
-                <div class="flex text-white gap-6 text-lg ml-2">
-                    <div>Our staff</div>
-                    <div>Gallery</div>
+        
+        <!-- Right Column -->
+        <div class="relative overflow-hidden">
+            <!-- Student Image -->
+            <img src="./image/Group 1.png" alt="Student" class="w-full h-full object-cover relative z-0">
+            
+            <!-- Overlay Navigation -->
+            <div class="absolute inset-0 z-10">
+                <div class="flex justify-between items-start p-8">
+                    <div></div> <!-- Empty space on left -->
+                    <div class="flex items-center gap-6">
+                        
+                        <div class="text-white font-semibold hover:text-amber-300 transition-colors cursor-pointer">Our Staff</div>
+                        <div class="text-white font-semibold hover:text-amber-300 transition-colors cursor-pointer">Gallery</div>
+                        <a href="register.html">
+                            <button class="bg-white text-blue-500 px-4 py-2 rounded-lg font-semibold hover:bg-amber-100 transition-colors shadow-lg">
+                                Login/Register
+                            </button>
+                        </a>
+                    </div>
                 </div>
-                <a href="registration.html"><img src="./image/Frame 1.png" alt="" class="rounded-3xl"></a>
             </div>
         </div>
     </div>
-    
 </body>
 </html>
